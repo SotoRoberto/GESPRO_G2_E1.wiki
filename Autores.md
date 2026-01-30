@@ -8,6 +8,8 @@ Autores:
 > Camila Ocampo Bastida 
 > Ximena Jazmín García Vargas
 > Arantxa Milene Amayo Vásquez 
+***
 
-Curso: Gestión de Proyectos y Reto Empresarial
-Institución: Universidad de Burgos
+
+- Curso: Gestión de Proyectos y Reto Empresarial
+- Institución: Universidad de Burgos
