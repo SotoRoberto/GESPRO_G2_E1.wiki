@@ -1,6 +1,6 @@
 # Descripción del proyecto
 
-El Gestor de Tareas es una aplicación desarrollada con fines académicos para aplicar conceptos de desarrollo web y diseño de APIs REST.
+El Gestor de Tareas es una aplicación web sencilla desarrollada con fines académicos, cuyo objetivo principal es aplicar la metodología Scrum y la gestión del trabajo mediante un tablero Kanban en GitHub.
 
 El sistema implementa un flujo de trabajo basado en estados:
 - TODO: tareas pendientes
