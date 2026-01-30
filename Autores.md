@@ -13,3 +13,7 @@ Autores:
 
 - Curso: Gestión de Proyectos y Reto Empresarial
 - Institución: Universidad de Burgos
+
+## Notas sobre el Desarrollo
+
+Durante la implementación del proyecto se utilizó ChatGPT (OpenAI) para generar el código, sugerencias de estructura de proyecto y mejoras en la lógica del backend y frontend.
