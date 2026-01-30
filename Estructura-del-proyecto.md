@@ -4,6 +4,7 @@ El repositorio está organizado de forma modular, separando claramente el backen
 
 ## Estructura general
 
+```
 /
 ├── backend/
 │ ├── app.py
@@ -19,6 +20,8 @@ El repositorio está organizado de forma modular, separando claramente el backen
 │ └── docs.doc
 ├── README.md
 └── .gitignore
+```
+
 
 ## Descripción de carpetas y archivos
 
