@@ -1,6 +1,6 @@
 # Arquitectura del sistema
 
-El sistema sigue una arquitectura cliente-servidor.
+La arquitectura del sistema se diseñó de forma deliberadamente simple para facilitar el desarrollo iterativo durante sprints cortos.
 
 ## Backend
 - Implementado en FastAPI
