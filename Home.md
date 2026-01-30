@@ -1,6 +1,6 @@
 # Gestor de Tareas
 
-Este proyecto se desarrolló como una práctica académica enfocada en la aplicación de la metodología Scrum, utilizando GitHub Projects y un tablero Kanban para la gestión del trabajo en equipo. Consiste en una aplicación web para la gestión de tareas mediante un tablero tipo Kanban (TODO, IN_PROGRESS, DONE).
+Este proyecto se desarrolló como una práctica académica enfocada en la aplicación de la metodología Scrum, utilizando GitHub Projects y un tablero Kanban para la gestión del trabajo en equipo. Consiste en una aplicación web para la gestión de tareas mediante un tablero tipo Kanban (TODO, IN_PROGRESS, DONE). Se empleó GPT para la realización del código.
 
 El sistema permite:
 - Crear tareas con título, descripción y tiempo estimado
